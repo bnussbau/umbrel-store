@@ -6,7 +6,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/*,/storage/*"
 
   app:
-    image: ghcr.io/usetrmnl/larapaper:0.50.0@sha256:5cf38c85bccbe38bd38cedc51956b9a4bf44b3ed913b0d3b3334f2b84575f560
+    image: ghcr.io/usetrmnl/larapaper:0.51.0@sha256:b9fe62b617ce74bff0983b2f0c463520b3fedb125bd544495c69b2ad1ea2a3cb
     environment:
       - PHP_OPCACHE_ENABLE=1
       - TRMNL_PROXY_REFRESH_MINUTES=15
