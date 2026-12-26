@@ -11,6 +11,7 @@ services:
       - PHP_OPCACHE_ENABLE=1
       - TRMNL_PROXY_REFRESH_MINUTES=15
       - DB_DATABASE=database/storage/database.sqlite
+      - APP_KEY=${APP_LARAPAPER_APP_KEY}
     volumes:
       - ${APP_DATA_DIR}/data/database/:/var/www/html/database/storage
       - ${APP_DATA_DIR}/data/images/:/var/www/html/storage/app/public/images/generated
